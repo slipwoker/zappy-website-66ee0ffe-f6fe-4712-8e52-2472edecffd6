@@ -1,0 +1,55 @@
+# סטודיו רנה — Generative Engine Optimization Map
+
+> A עיצוב ויצירה business.
+
+---
+
+## Pages
+
+### Home
+https://-66ee0ffe.zappy5.app
+
+### About
+https://-66ee0ffe.zappy5.app/about
+
+### Services
+https://-66ee0ffe.zappy5.app/services
+
+### Contact
+https://-66ee0ffe.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-66ee0ffe.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-66ee0ffe.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-66ee0ffe.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About סטודיו רנה
+סטודיו רנה is a business in the עיצוב ויצירה industry.
+
+## Target Audience
+- בעלי עסקים קטנים
+- מארגני אירועים
+- סטארטאפים בתחום היצירה
+
+## Industry
+עיצוב ויצירה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-66ee0ffe.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-66ee0ffe.zappy5.app/robots.txt
